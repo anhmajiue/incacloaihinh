@@ -1,0 +1,14 @@
+D:\Test\incacloaihinh\incacloaihinh\bin\Debug\net8.0\incacloaihinh.exe
+D:\Test\incacloaihinh\incacloaihinh\bin\Debug\net8.0\incacloaihinh.deps.json
+D:\Test\incacloaihinh\incacloaihinh\bin\Debug\net8.0\incacloaihinh.runtimeconfig.json
+D:\Test\incacloaihinh\incacloaihinh\bin\Debug\net8.0\incacloaihinh.dll
+D:\Test\incacloaihinh\incacloaihinh\bin\Debug\net8.0\incacloaihinh.pdb
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.GeneratedMSBuildEditorConfig.editorconfig
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.AssemblyInfoInputs.cache
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.AssemblyInfo.cs
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.csproj.CoreCompileInputs.cache
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.dll
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\refint\incacloaihinh.dll
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.pdb
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\incacloaihinh.genruntimeconfig.cache
+D:\Test\incacloaihinh\incacloaihinh\obj\Debug\net8.0\ref\incacloaihinh.dll
